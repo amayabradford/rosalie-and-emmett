@@ -1,0 +1,68 @@
+<svg viewBox="0 0 480 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="venomGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="rgba(212,168,85,0.2)"/>
+      <stop offset="40%" stop-color="rgba(180,120,50,0.08)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <linearGradient id="venomPulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="transparent"/>
+      <stop offset="50%" stop-color="rgba(212,168,85,0.3)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="260" fill="#0a0908"/>
+  <rect width="480" height="260" fill="url(#venomGlow)"/>
+  <!-- Dark room walls -->
+  <line x1="0" y1="180" x2="480" y2="180" stroke="#1a1614" stroke-width="1" opacity="0.5"/>
+  <rect x="0" y="180" width="480" height="80" fill="#0e0c0a"/>
+  <!-- Table/surface -->
+  <rect x="100" y="125" width="280" height="8" fill="#1a1614" rx="2"/>
+  <!-- Emmett lying on table -->
+  <g transform="translate(240, 115)">
+    <!-- Body -->
+    <line x1="-80" y1="0" x2="80" y2="0" stroke="#2a2018" stroke-width="8" stroke-linecap="round"/>
+    <!-- Head -->
+    <circle cx="-85" cy="0" r="10" fill="#2a2018"/>
+    <!-- Arms at sides -->
+    <line x1="-40" y1="2" x2="-45" y2="12" stroke="#2a2018" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+    <line x1="30" y1="2" x2="35" y2="12" stroke="#2a2018" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+    <!-- Venom lines spreading through body - golden veins -->
+    <path d="M-60,0 Q-40,-3 -20,0 Q0,2 20,0 Q40,-2 60,0" stroke="#d4a855" stroke-width="0.8" opacity="0.4" fill="none"/>
+    <path d="M-50,-2 Q-35,3 -20,-1" stroke="#d4a855" stroke-width="0.5" opacity="0.3" fill="none"/>
+    <path d="M10,2 Q25,-2 45,1" stroke="#d4a855" stroke-width="0.5" opacity="0.3" fill="none"/>
+    <path d="M-70,0 Q-75,-5 -80,-10" stroke="#d4a855" stroke-width="0.5" opacity="0.25" fill="none"/>
+    <path d="M-70,0 Q-72,5 -78,10" stroke="#d4a855" stroke-width="0.5" opacity="0.25" fill="none"/>
+  </g>
+  <!-- Venom fire particles rising -->
+  <circle cx="200" cy="95" r="1.5" fill="#d4a855" opacity="0.35"/>
+  <circle cx="230" cy="85" r="1" fill="#d4a855" opacity="0.25"/>
+  <circle cx="260" cy="90" r="1.2" fill="#d4a855" opacity="0.3"/>
+  <circle cx="290" cy="80" r="0.8" fill="#d4a855" opacity="0.2"/>
+  <circle cx="220" cy="75" r="1" fill="#d4a855" opacity="0.15"/>
+  <circle cx="250" cy="70" r="0.8" fill="#d4a855" opacity="0.12"/>
+  <circle cx="180" cy="88" r="0.6" fill="#d4a855" opacity="0.2"/>
+  <circle cx="310" cy="92" r="0.7" fill="#d4a855" opacity="0.18"/>
+  <!-- Carlisle standing figure -->
+  <g transform="translate(370, 70)" opacity="0.5">
+    <circle cx="0" cy="0" r="7" fill="#8a8078"/>
+    <line x1="0" y1="7" x2="0" y2="42" stroke="#8a8078" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="0" y1="42" x2="-6" y2="62" stroke="#8a8078" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="0" y1="42" x2="6" y2="62" stroke="#8a8078" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Arms at sides, watchful -->
+    <line x1="0" y1="15" x2="-12" y2="35" stroke="#8a8078" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="0" y1="15" x2="10" y2="32" stroke="#8a8078" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <!-- Rosalie watching, near -->
+  <g transform="translate(110, 75)" opacity="0.55">
+    <circle cx="0" cy="0" r="7" fill="#c9a44e"/>
+    <path d="M-6,-3 Q-10,8 -12,22" stroke="#d4a855" stroke-width="1.5" opacity="0.3" fill="none" stroke-linecap="round"/>
+    <path d="M6,-3 Q10,8 10,18" stroke="#d4a855" stroke-width="1.2" opacity="0.25" fill="none" stroke-linecap="round"/>
+    <line x1="0" y1="7" x2="0" y2="42" stroke="#c9a44e" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="0" y1="42" x2="-6" y2="62" stroke="#c9a44e" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="0" y1="42" x2="6" y2="62" stroke="#c9a44e" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Hands clasped -->
+    <line x1="0" y1="18" x2="8" y2="30" stroke="#c9a44e" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="0" y1="18" x2="-6" y2="30" stroke="#c9a44e" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>

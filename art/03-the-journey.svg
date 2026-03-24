@@ -1,0 +1,60 @@
+<svg viewBox="0 0 480 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="nightSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#08080a"/>
+      <stop offset="100%" stop-color="#12100d"/>
+    </linearGradient>
+    <radialGradient id="trailGlow" cx="0.5" cy="0.7" r="0.3">
+      <stop offset="0%" stop-color="rgba(212,168,85,0.1)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="260" fill="url(#nightSky)"/>
+  <rect width="480" height="260" fill="url(#trailGlow)"/>
+  <!-- Stars -->
+  <circle cx="50" cy="30" r="1" fill="#e8e4df" opacity="0.3"/>
+  <circle cx="130" cy="18" r="0.8" fill="#e8e4df" opacity="0.25"/>
+  <circle cx="200" cy="45" r="1.2" fill="#e8e4df" opacity="0.2"/>
+  <circle cx="350" cy="25" r="0.8" fill="#e8e4df" opacity="0.35"/>
+  <circle cx="420" cy="40" r="1" fill="#e8e4df" opacity="0.2"/>
+  <circle cx="90" cy="55" r="0.6" fill="#e8e4df" opacity="0.3"/>
+  <circle cx="300" cy="15" r="0.7" fill="#e8e4df" opacity="0.25"/>
+  <!-- Moon -->
+  <circle cx="400" cy="45" r="22" fill="#d4a855" opacity="0.15"/>
+  <circle cx="400" cy="45" r="16" fill="#d4a855" opacity="0.08"/>
+  <!-- Mountain range - far -->
+  <path d="M0,200 L40,140 L80,165 L140,110 L200,150 L250,120 L310,145 L360,100 L420,135 L460,115 L480,130 L480,260 L0,260 Z" fill="#111010" opacity="0.9"/>
+  <!-- Mountain range - near -->
+  <path d="M0,220 L60,175 L120,195 L180,160 L240,185 L300,165 L360,180 L420,155 L480,175 L480,260 L0,260 Z" fill="#151310"/>
+  <!-- Ground/trail -->
+  <path d="M0,230 Q120,225 240,220 Q360,215 480,225 L480,260 L0,260 Z" fill="#181510"/>
+  <!-- Motion trail - golden streaks -->
+  <line x1="160" y1="195" x2="100" y2="198" stroke="#d4a855" stroke-width="1" opacity="0.15" stroke-linecap="round"/>
+  <line x1="155" y1="200" x2="80" y2="205" stroke="#d4a855" stroke-width="0.8" opacity="0.1" stroke-linecap="round"/>
+  <line x1="165" y1="205" x2="110" y2="208" stroke="#d4a855" stroke-width="0.6" opacity="0.08" stroke-linecap="round"/>
+  <!-- Rosalie carrying Emmett - running silhouette -->
+  <g transform="translate(240, 180)">
+    <!-- Combined golden aura -->
+    <ellipse cx="0" cy="10" rx="30" ry="35" fill="rgba(212,168,85,0.07)"/>
+    <!-- Rosalie -->
+    <circle cx="-4" cy="-10" r="7" fill="#c9a44e" opacity="0.65"/>
+    <!-- Hair streaming behind -->
+    <path d="M-10,-12 Q-25,-5 -35,5" stroke="#d4a855" stroke-width="2" opacity="0.3" fill="none" stroke-linecap="round"/>
+    <path d="M-8,-8 Q-22,0 -30,10" stroke="#d4a855" stroke-width="1.5" opacity="0.25" fill="none" stroke-linecap="round"/>
+    <!-- Rosalie body - leaning forward in run -->
+    <line x1="-2" y1="-3" x2="4" y2="22" stroke="#c9a44e" stroke-width="3.5" opacity="0.55" stroke-linecap="round"/>
+    <!-- Legs in motion -->
+    <line x1="3" y1="20" x2="14" y2="35" stroke="#c9a44e" stroke-width="2.5" opacity="0.45" stroke-linecap="round"/>
+    <line x1="4" y1="22" x2="-8" y2="36" stroke="#c9a44e" stroke-width="2.5" opacity="0.45" stroke-linecap="round"/>
+    <!-- Arms cradling Emmett -->
+    <line x1="0" y1="2" x2="15" y2="-2" stroke="#c9a44e" stroke-width="2.5" opacity="0.5" stroke-linecap="round"/>
+    <line x1="0" y1="8" x2="15" y2="10" stroke="#c9a44e" stroke-width="2.5" opacity="0.5" stroke-linecap="round"/>
+    <!-- Emmett being carried -->
+    <circle cx="18" cy="-2" r="6" fill="#2a2018" opacity="0.7"/>
+    <line x1="16" y1="4" x2="14" y2="16" stroke="#2a2018" stroke-width="4" opacity="0.55" stroke-linecap="round"/>
+    <!-- Speed particles -->
+    <circle cx="-30" cy="5" r="1" fill="#d4a855" opacity="0.2"/>
+    <circle cx="-25" cy="15" r="0.8" fill="#d4a855" opacity="0.15"/>
+    <circle cx="-35" cy="20" r="0.6" fill="#d4a855" opacity="0.1"/>
+  </g>
+</svg>

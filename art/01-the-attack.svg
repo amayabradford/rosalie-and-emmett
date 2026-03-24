@@ -1,0 +1,56 @@
+<svg viewBox="0 0 480 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d0b08"/>
+      <stop offset="100%" stop-color="#1a1510"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0.75" cy="0.2" r="0.35">
+      <stop offset="0%" stop-color="rgba(212,168,85,0.12)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="260" fill="url(#sky1)"/>
+  <rect width="480" height="260" fill="url(#moonGlow)"/>
+  <!-- Moon -->
+  <circle cx="360" cy="50" r="18" fill="#d4a855" opacity="0.25"/>
+  <circle cx="360" cy="50" r="14" fill="#d4a855" opacity="0.1"/>
+  <!-- Far trees -->
+  <polygon points="20,180 35,90 50,180" fill="#141210" opacity="0.8"/>
+  <polygon points="60,180 80,70 100,180" fill="#141210" opacity="0.8"/>
+  <polygon points="110,180 125,100 140,180" fill="#141210" opacity="0.7"/>
+  <polygon points="160,180 178,60 196,180" fill="#121010" opacity="0.9"/>
+  <polygon points="210,180 230,80 250,180" fill="#141210" opacity="0.8"/>
+  <polygon points="270,180 285,95 300,180" fill="#121010" opacity="0.9"/>
+  <polygon points="320,180 340,65 360,180" fill="#141210" opacity="0.7"/>
+  <polygon points="370,180 388,85 406,180" fill="#121010" opacity="0.8"/>
+  <polygon points="420,180 440,75 460,180" fill="#141210" opacity="0.9"/>
+  <!-- Ground -->
+  <ellipse cx="240" cy="260" rx="280" ry="90" fill="#151210"/>
+  <!-- Bear silhouette -->
+  <g transform="translate(260,148)" opacity="0.85">
+    <ellipse cx="0" cy="12" rx="38" ry="22" fill="#1a1512"/>
+    <ellipse cx="-30" cy="6" rx="16" ry="14" fill="#1a1512"/>
+    <circle cx="-38" cy="-2" r="6" fill="#1a1512"/>
+    <circle cx="-42" cy="-2" r="6" fill="#1a1512"/>
+    <ellipse cx="-22" cy="28" rx="6" ry="10" fill="#1a1512"/>
+    <ellipse cx="-8" cy="30" rx="6" ry="10" fill="#1a1512"/>
+    <ellipse cx="14" cy="30" rx="6" ry="10" fill="#1a1512"/>
+    <ellipse cx="28" cy="28" rx="6" ry="10" fill="#1a1512"/>
+    <!-- Eyes -->
+    <circle cx="-36" cy="-1" r="1.5" fill="#d4a855" opacity="0.8"/>
+    <circle cx="-30" cy="-1" r="1.5" fill="#d4a855" opacity="0.8"/>
+  </g>
+  <!-- Fallen figure -->
+  <g transform="translate(160, 200)" opacity="0.6">
+    <ellipse cx="0" cy="0" rx="25" ry="4" fill="#3a2a1a"/>
+    <circle cx="-20" cy="-3" r="6" fill="#2a2018"/>
+    <line x1="-12" y1="-1" x2="20" y2="2" stroke="#2a2018" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- Blood accent -->
+  <circle cx="175" cy="200" r="3" fill="#8b2020" opacity="0.35"/>
+  <circle cx="168" cy="203" r="2" fill="#8b2020" opacity="0.25"/>
+  <!-- Scratch marks -->
+  <line x1="185" y1="195" x2="195" y2="205" stroke="#8b2020" stroke-width="0.8" opacity="0.3"/>
+  <line x1="189" y1="194" x2="199" y2="204" stroke="#8b2020" stroke-width="0.8" opacity="0.25"/>
+  <line x1="193" y1="193" x2="203" y2="203" stroke="#8b2020" stroke-width="0.8" opacity="0.2"/>
+</svg>
