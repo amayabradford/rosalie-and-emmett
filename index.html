@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rosalie & Emmett — A Twilight Story</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400&display=swap');
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      font-weight: 300;
+      background: #0a0a0a;
+      color: #e8e4df;
+      line-height: 1.8;
+      overflow-x: hidden;
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+      position: relative;
+      background: radial-gradient(ellipse at 50% 80%, #1a1209 0%, #0a0a0a 70%);
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.02'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      opacity: 0.5;
+    }
+
+    .hero-content { position: relative; z-index: 1; }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      font-size: clamp(3rem, 8vw, 6rem);
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+      background: linear-gradient(135deg, #d4a855, #f5e6c8, #d4a855);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero .subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.25rem;
+      color: #8a7d6b;
+      margin-bottom: 3rem;
+    }
+
+    .hero .year {
+      font-size: 0.75rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: #5a5248;
+    }
+
+    .scroll-hint {
+      position: absolute;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+      color: #3a3530;
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    .scroll-hint .arrow {
+      width: 1px;
+      height: 40px;
+      background: linear-gradient(to bottom, #3a3530, transparent);
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 0.4; }
+      50% { opacity: 1; }
+    }
+
+    /* Timeline */
+    .timeline {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 6rem 2rem;
+      position: relative;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 2rem;
+      top: 0;
+      bottom: 0;
+      width: 1px;
+      background: linear-gradient(to bottom, transparent, #2a2520 10%, #2a2520 90%, transparent);
+    }
+
+    @media (min-width: 640px) {
+      .timeline::before { left: 50%; }
+    }
+
+    .event {
+      position: relative;
+      padding-left: 3rem;
+      margin-bottom: 5rem;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeIn 0.6s ease forwards;
+    }
+
+    .event:nth-child(1) { animation-delay: 0.2s; }
+    .event:nth-child(2) { animation-delay: 0.4s; }
+    .event:nth-child(3) { animation-delay: 0.6s; }
+    .event:nth-child(4) { animation-delay: 0.8s; }
+    .event:nth-child(5) { animation-delay: 1.0s; }
+
+    @keyframes fadeIn {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .event::before {
+      content: '';
+      position: absolute;
+      left: calc(2rem - 4px);
+      top: 0.6rem;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #d4a855;
+      box-shadow: 0 0 12px rgba(212, 168, 85, 0.4);
+    }
+
+    @media (min-width: 640px) {
+      .event { padding-left: calc(50% + 2rem); }
+      .event::before { left: calc(50% - 4px); }
+      .event:nth-child(even) {
+        padding-left: 2rem;
+        padding-right: calc(50% + 2rem);
+        text-align: right;
+      }
+    }
+
+    .event .label {
+      font-size: 0.65rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: #d4a855;
+      margin-bottom: 0.5rem;
+    }
+
+    .event h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      font-size: 1.6rem;
+      margin-bottom: 0.75rem;
+      color: #f5f0e8;
+    }
+
+    .event p {
+      font-size: 0.95rem;
+      color: #9a9590;
+    }
+
+    /* Poem */
+    .poem-section {
+      background: linear-gradient(180deg, #0a0a0a, #0f0d0a, #0a0a0a);
+      padding: 6rem 2rem;
+      text-align: center;
+    }
+
+    .poem-section .label {
+      font-size: 0.65rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: #d4a855;
+      margin-bottom: 2rem;
+    }
+
+    .poem {
+      max-width: 560px;
+      margin: 0 auto;
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.2rem;
+      line-height: 2;
+      color: #b0a898;
+    }
+
+    .poem .stanza { margin-bottom: 2rem; }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 4rem 2rem;
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #2a2520;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="hero-content">
+      <p class="year">Tennessee &mdash; 1935</p>
+      <h1>Rosalie &amp; Emmett</h1>
+      <p class="subtitle">How love was born from the edge of death</p>
+    </div>
+    <div class="scroll-hint">
+      scroll
+      <div class="arrow"></div>
+    </div>
+  </section>
+
+  <section class="timeline">
+
+    <div class="event">
+      <div class="label">The Attack</div>
+      <h2>Mauled by a Bear</h2>
+      <p>In the wild forests of the Appalachian Mountains, a young man named Emmett McCarty was attacked by a massive black bear while hiking. Left broken and bleeding, he lay dying on the forest floor with no hope of rescue.</p>
+    </div>
+
+    <div class="event">
+      <div class="label">The Discovery</div>
+      <h2>Rosalie Heard His Cries</h2>
+      <p>Rosalie Hale, hunting nearby, found Emmett at the edge of death. His dark curly hair and deep dimples stirred something in her &mdash; a memory of her friend Vera&rsquo;s baby boy, and the human life she had lost forever.</p>
+    </div>
+
+    <div class="event">
+      <div class="label">The Journey</div>
+      <h2>One Hundred Miles</h2>
+      <p>Rather than risk losing control, Rosalie gathered Emmett into her arms and ran. She carried him over a hundred miles through the wilderness, fighting every instinct, driven by a single desperate purpose &mdash; to save him.</p>
+    </div>
+
+    <div class="event">
+      <div class="label">The Transformation</div>
+      <h2>Carlisle&rsquo;s Gift</h2>
+      <p>She brought Emmett to Carlisle Cullen and begged him to do what she could not. Carlisle&rsquo;s venom burned through Emmett for three agonizing days, remaking him into something immortal, something unbreakable.</p>
+    </div>
+
+    <div class="event">
+      <div class="label">The Awakening</div>
+      <h2>Built to Last</h2>
+      <p>When Emmett opened his new eyes, the first thing he saw was Rosalie. He later said she was so beautiful he thought he&rsquo;d died and gone to heaven. From that moment on, they were inseparable &mdash; married again and again across the decades.</p>
+    </div>
+
+  </section>
+
+  <section class="poem-section">
+    <p class="label">The Poem</p>
+    <div class="poem">
+      <div class="stanza">
+        In the woods of Tennessee, nineteen thirty-five,<br>
+        A bear had torn through Emmett, barely left alive.<br>
+        But Rosalie came running, golden, fierce, and bright,<br>
+        She carried him a hundred miles through the fading light.
+      </div>
+      <div class="stanza">
+        His dimples stirred a memory, a life she&rsquo;d lost before,<br>
+        She brought him home to Carlisle and begged him, save him more.<br>
+        The venom burned like fire, but when the pain had passed,<br>
+        Emmett woke immortal, and their love was built to last.
+      </div>
+    </div>
+  </section>
+
+  <footer>A Twilight Story</footer>
+
+</body>
+</html>
